@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dodge the Obstacles Game</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+
+    <h1>Dodge the Objects</h1>
+
+    <div class="game-container">
+
+        <div class="score-board">
+            <span id="score">Score: 0</span>
+            <span id="highScore">High Score: 0</span>
+        </div>
+
+        <canvas id="gameCanvas" width="400" height="550"></canvas>
+
+        <div id="gameOver">
+            <h2>GAME OVER!</h2>
+            <p id="finalScore">Your Score: 0</p>
+            <button onclick="restartGame()">Play Again</button>
+        </div>
+
+    </div>
+
+    <div class="controls">
+        <button id="leftBtn">◀</button>
+        <button id="rightBtn">▶</button>
+    </div>
+
+    <p class="instructions">
+        Use LEFT and RIGHT arrow keys to dodge the falling objects!
+    </p>
+
+    <script src="game.js"></script>
+</body>
+</html>
