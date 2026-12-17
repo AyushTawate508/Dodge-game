@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone</title>
+    <link rel="stylesheet" href="youtube.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <img src="youtube.png" alt="YouTube">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search videos..."
+        >
+
+        <button id="search-btn">🔍</button>
+    </header>
+
+    <!-- Sidebar -->
+    <aside>
+        <a href="#" id="home-btn">🏠 Home</a>
+        <a href="#" id="liked-btn">👍 Liked Videos</a>
+        <a href="#" id="subscribed-btn">🔔 Subscriptions</a>
+    </aside>
+
+    <!-- Main Content -->
+    <main>
+
+        <div class="categories">
+            <button class="category-btn active" data-category="All">All</button>
+            <button class="category-btn" data-category="Music">Music</button>
+            <button class="category-btn" data-category="Gaming">Gaming</button>
+            <button class="category-btn" data-category="Technology">Technology</button>
+            <button class="category-btn" data-category="Education">Education</button>
+        </div>
+
+        <h2 id="section-title">Recommended Videos</h2>
+
+        <div id="video-container"></div>
+
+    </main>
+
+    <!-- Video Player -->
+    <div id="video-modal" class="modal" hidden>
+        <div class="modal-content">
+
+            <button id="close-modal">✕</button>
+
+            <h2 id="video-title"></h2>
+
+            <iframe
+                id="video-player"
+                title="Video player"
+                src=""
+                allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+
+            <div class="video-actions">
+                <button id="like-btn">👍 Like</button>
+                <button id="subscribe-btn">🔔 Subscribe</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="youtube.js"></script>
+</body>
+</html>

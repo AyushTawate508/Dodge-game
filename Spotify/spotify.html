@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Spotify Clone</title>
+
+    <link rel="stylesheet" href="spotify.css">
+</head>
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <h1>🟢 Spotify</h1>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="🔍 Search songs..."
+        >
+    </header>
+
+    <!-- Sidebar -->
+
+    <aside>
+        <h2>Your Library</h2>
+
+        <button id="home-btn">🏠 Home</button>
+
+        <button id="liked-btn">❤️ Liked Songs</button>
+
+        <button id="library-btn">🎵 My Library</button>
+
+        <label for="song-upload" class="upload-btn">
+            ➕ Add Songs
+        </label>
+
+        <input
+            type="file"
+            id="song-upload"
+            accept="audio/*"
+            multiple
+            hidden
+        >
+    </aside>
+
+    <!-- Main Content -->
+
+    <main>
+
+        <div class="welcome">
+            <h1>Good Vibes, Great Music 🎶</h1>
+            <p>Listen to your favourite songs anytime!</p>
+        </div>
+
+        <h2 id="section-title">Your Music</h2>
+
+        <div id="song-container"></div>
+
+    </main>
+
+    <!-- Music Player -->
+
+    <footer class="music-player">
+
+        <div class="song-details">
+            <div id="current-image">🎵</div>
+
+            <div>
+                <h4 id="current-title">No song selected</h4>
+                <p id="current-artist">Add songs to begin</p>
+            </div>
+        </div>
+
+        <div class="player-controls">
+
+            <div class="control-buttons">
+                <button id="prev-btn">⏮️</button>
+                <button id="play-btn">▶️</button>
+                <button id="next-btn">⏭️</button>
+            </div>
+
+            <div class="progress-container">
+
+                <span id="current-time">0:00</span>
+
+                <input
+                    type="range"
+                    id="progress"
+                    min="0"
+                    max="100"
+                    value="0"
+                >
+
+                <span id="duration">0:00</span>
+
+            </div>
+
+        </div>
+
+        <div class="volume-container">
+            <span>🔊</span>
+
+            <input
+                type="range"
+                id="volume"
+                min="0"
+                max="100"
+                value="70"
+            >
+        </div>
+
+    </footer>
+
+    <audio id="audio"></audio>
+
+    <script src="spotify.js"></script>
+
+</body>
+</html>
