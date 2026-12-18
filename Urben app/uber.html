@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Uber Clone - Ride Booking</title>
+
+    <link rel="stylesheet" href="uber.css">
+
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Uber</div>
+
+        <nav>
+            <a href="#booking">Ride</a>
+            <a href="#mapSection">Map</a>
+        </nav>
+
+        <div class="user">👤 Ayush</div>
+    </header>
+
+    <main>
+
+        <section class="booking" id="booking">
+
+            <h1>Go anywhere with Uber</h1>
+
+            <p>Request a ride for your next journey.</p>
+
+            <div class="location-box">
+
+                <label for="pickup">Pickup location</label>
+
+                <select id="pickup">
+                    <option value="">Select Pickup</option>
+                    <option value="andheri">Andheri</option>
+                    <option value="bandra">Bandra</option>
+                    <option value="dadar">Dadar</option>
+                    <option value="cst">CSMT</option>
+                    <option value="juhu">Juhu</option>
+                    <option value="airport">Mumbai Airport</option>
+                </select>
+
+                <label for="drop">Drop location</label>
+
+                <select id="drop">
+                    <option value="">Select Destination</option>
+                    <option value="andheri">Andheri</option>
+                    <option value="bandra">Bandra</option>
+                    <option value="dadar">Dadar</option>
+                    <option value="cst">CSMT</option>
+                    <option value="juhu">Juhu</option>
+                    <option value="airport">Mumbai Airport</option>
+                </select>
+
+                <button id="findRide">Find Ride</button>
+
+            </div>
+
+            <div id="rideOptions" class="hidden">
+
+                <h2>Choose a ride</h2>
+
+                <div class="ride-card" data-ride="auto">
+                    <span class="car">🛺</span>
+
+                    <div>
+                        <h3>Auto</h3>
+                        <p>Affordable three-wheeler</p>
+                    </div>
+
+                    <strong id="autoPrice">₹0</strong>
+                </div>
+
+                <div class="ride-card" data-ride="go">
+                    <span class="car">🚗</span>
+
+                    <div>
+                        <h3>Uber Go</h3>
+                        <p>Affordable everyday rides</p>
+                    </div>
+
+                    <strong id="goPrice">₹0</strong>
+                </div>
+
+                <div class="ride-card" data-ride="premier">
+                    <span class="car">🚘</span>
+
+                    <div>
+                        <h3>Premier</h3>
+                        <p>Comfortable premium rides</p>
+                    </div>
+
+                    <strong id="premierPrice">₹0</strong>
+                </div>
+
+                <p id="distance"></p>
+
+                <button id="bookRide">Confirm Ride</button>
+
+            </div>
+
+            <div id="confirmation" class="hidden">
+
+                <h2>✅ Ride Booked!</h2>
+
+                <p id="bookingDetails"></p>
+
+                <button id="cancelRide">Cancel Ride</button>
+
+            </div>
+
+            <p id="message" role="status"></p>
+
+        </section>
+
+        <section class="map-container" id="mapSection">
+
+            <h2>Explore the Map</h2>
+
+            <p class="map-help">
+                Select locations above or click the map
+                to set pickup and destination.
+            </p>
+
+            <div id="map"></div>
+
+            <button id="resetMap">Reset Map</button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Uber Clone | HTML CSS JavaScript Project</p>
+        <small>Educational demonstration, not affiliated with Uber.</small>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="uber.js"></script>
+
+</body>
+</html>

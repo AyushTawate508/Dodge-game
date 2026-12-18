@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LearnHub - Online Learning</title>
+
+    <link rel="stylesheet" href="learning.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <h2>🎓 LearnHub</h2>
+
+        <nav>
+            <button id="homeBtn">Home</button>
+            <button id="coursesBtn">Courses</button>
+            <button id="myLearningBtn">My Learning</button>
+        </nav>
+
+        <div class="profile">
+            👤 Ayush
+        </div>
+
+    </header>
+
+    <!-- HOME PAGE -->
+
+    <section id="homePage">
+
+        <div class="hero">
+
+            <h1>Learn New Skills Online 🚀</h1>
+
+            <p>
+                Explore courses, complete lessons,
+                and track your learning progress.
+            </p>
+
+            <button id="exploreBtn">
+                Explore Courses
+            </button>
+
+        </div>
+
+        <!-- DASHBOARD -->
+
+        <div class="dashboard">
+
+            <div class="stat-card">
+                <h3>Total Courses</h3>
+                <h1 id="totalCourses">0</h1>
+            </div>
+
+            <div class="stat-card">
+                <h3>Enrolled Courses</h3>
+                <h1 id="enrolledCourses">0</h1>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed Courses</h3>
+                <h1 id="completedCourses">0</h1>
+            </div>
+
+        </div>
+
+        <h2 class="section-title">Popular Courses</h2>
+
+        <div id="homeCourses" class="course-container"></div>
+
+    </section>
+
+    <!-- ALL COURSES -->
+
+    <section id="coursesPage" class="hidden">
+
+        <h1 class="page-title">
+            Explore Our Courses
+        </h1>
+
+        <input
+            type="text"
+            id="searchCourse"
+            placeholder="🔍 Search courses..."
+        >
+
+        <div id="allCourses" class="course-container"></div>
+
+    </section>
+
+    <!-- MY LEARNING -->
+
+    <section id="learningPage" class="hidden">
+
+        <h1 class="page-title">My Learning 📚</h1>
+
+        <div id="myCourses" class="course-container"></div>
+
+    </section>
+
+    <!-- LESSON PAGE -->
+
+    <section id="lessonPage" class="hidden">
+
+        <button id="backBtn" class="back-btn">
+            ← Back to Courses
+        </button>
+
+        <div class="lesson-layout">
+
+            <div class="lesson-content">
+
+                <h1 id="courseTitle"></h1>
+
+                <h2 id="lessonTitle"></h2>
+
+                <div class="lesson-video">
+                    <span>▶</span>
+                    <p>Learning Lesson</p>
+                </div>
+
+                <div id="lessonDescription"></div>
+
+                <button id="completeLessonBtn">
+                    Mark as Completed ✓
+                </button>
+
+                <button id="nextLessonBtn">
+                    Next Lesson →
+                </button>
+
+                <div class="progress-section">
+
+                    <h3>Course Progress</h3>
+
+                    <div class="progress-bar">
+                        <div id="lessonProgress"></div>
+                    </div>
+
+                    <p id="progressText">0% Completed</p>
+
+                </div>
+
+                <button id="certificateBtn" class="hidden">
+                    🏆 View Certificate
+                </button>
+
+            </div>
+
+            <div class="lesson-sidebar">
+
+                <h2>Course Lessons</h2>
+
+                <div id="lessonList"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CERTIFICATE -->
+
+    <section id="certificatePage" class="hidden">
+
+        <div class="certificate">
+
+            <h1>🏆 Certificate of Completion</h1>
+
+            <p>This certificate is presented to</p>
+
+            <h2>Ayush</h2>
+
+            <p>For successfully completing the course</p>
+
+            <h2 id="certificateCourse"></h2>
+
+            <p id="certificateDate"></p>
+
+            <h3>LearnHub Academy 🎓</h3>
+
+            <button onclick="window.print()">
+                Print Certificate
+            </button>
+
+        </div>
+
+        <button id="certificateBackBtn">
+            ← Back to Learning
+        </button>
+
+    </section>
+
+    <footer>
+        <p>© LearnHub | Online Learning App</p>
+    </footer>
+
+    <script src="learning.js"></script>
+
+</body>
+</html>

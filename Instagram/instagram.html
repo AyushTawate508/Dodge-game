@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Clone</title>
+    <link rel="stylesheet" href="instagram.css">
+</head>
+<body>
+
+    <header>
+        <img src="instagram.png" alt="Instagram">
+
+        <nav>
+            <button id="homeBtn">🏠 Home</button>
+            <button id="searchBtn">🔍 Search</button>
+            <button id="createBtn">➕ Create</button>
+            <button id="savedBtn">🔖 Saved</button>
+            <button id="profileBtn">👤 Profile</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME -->
+        <section id="homePage">
+
+            <div class="stories">
+                <div class="story" data-user="ayush">
+                    <img src="https://i.pravatar.cc/100?img=12" alt="Ayush">
+                    <p>ayush</p>
+                </div>
+
+                <div class="story" data-user="rohan">
+                    <img src="https://i.pravatar.cc/100?img=13" alt="Rohan">
+                    <p>rohan</p>
+                </div>
+
+                <div class="story" data-user="priya">
+                    <img src="https://i.pravatar.cc/100?img=47" alt="Priya">
+                    <p>priya</p>
+                </div>
+
+                <div class="story" data-user="alex">
+                    <img src="https://i.pravatar.cc/100?img=15" alt="Alex">
+                    <p>alex</p>
+                </div>
+            </div>
+
+            <div id="postsContainer"></div>
+
+        </section>
+
+        <!-- SEARCH -->
+        <section id="searchPage" class="hidden">
+            <h2>Search Posts</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search username or caption..."
+            >
+
+            <div id="searchResults"></div>
+        </section>
+
+        <!-- CREATE POST -->
+        <section id="createPage" class="hidden">
+
+            <div class="form-box">
+                <h2>Create New Post</h2>
+
+                <input
+                    type="file"
+                    id="postImage"
+                    accept="image/*"
+                >
+
+                <img id="imagePreview" class="hidden" alt="Preview">
+
+                <textarea
+                    id="captionInput"
+                    placeholder="Write a caption..."
+                ></textarea>
+
+                <button id="uploadBtn">Share Post</button>
+                <p id="uploadMessage"></p>
+            </div>
+
+        </section>
+
+        <!-- SAVED POSTS -->
+        <section id="savedPage" class="hidden">
+            <h2>Saved Posts</h2>
+            <div id="savedPosts"></div>
+        </section>
+
+        <!-- PROFILE -->
+        <section id="profilePage" class="hidden">
+
+            <div class="profile-header">
+                <img
+                    src="https://i.pravatar.cc/150?img=12"
+                    alt="Profile"
+                >
+
+                <div>
+                    <h2>ayush</h2>
+                    <p>Frontend Web Developer 💻</p>
+                    <p>Learning HTML, CSS & JavaScript 🚀</p>
+                </div>
+            </div>
+
+            <div class="profile-stats">
+                <p><strong id="postCount">0</strong> Posts</p>
+                <p><strong>250</strong> Followers</p>
+                <p><strong>180</strong> Following</p>
+            </div>
+
+            <h3>My Posts</h3>
+            <div id="myPosts" class="profile-grid"></div>
+
+        </section>
+
+    </main>
+
+    <script src="instagram.js"></script>
+</body>
+</html>
