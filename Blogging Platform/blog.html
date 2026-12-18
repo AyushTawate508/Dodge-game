@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blogify - Blogging Platform</title>
+
+    <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+        <h1>📝 Blogify</h1>
+
+        <nav>
+            <button id="homeBtn">Home</button>
+            <button id="allBtn">All Posts</button>
+            <button id="draftBtn">Drafts</button>
+            <button id="createBtn">+ Create Post</button>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+        <h1>Share Your Stories With The World</h1>
+        <p>Create, edit and publish your own blog posts.</p>
+        <button id="startBtn">Start Writing</button>
+    </section>
+
+    <!-- DASHBOARD -->
+
+    <section class="dashboard">
+
+        <div class="stat-card">
+            <h2 id="totalPosts">0</h2>
+            <p>Total Posts</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="publishedPosts">0</h2>
+            <p>Published Posts</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="draftPosts">0</h2>
+            <p>Drafts</p>
+        </div>
+
+    </section>
+
+    <!-- POSTS SECTION -->
+
+    <section id="postsSection">
+
+        <h2 id="sectionTitle">All Blog Posts</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 Search blog posts..."
+        >
+
+        <div id="postsContainer" class="posts-container"></div>
+
+    </section>
+
+    <!-- CREATE / EDIT FORM -->
+
+    <section id="editorSection" class="hidden">
+
+        <div class="editor">
+
+            <h2 id="editorTitle">Create New Post</h2>
+
+            <form id="blogForm">
+
+                <label for="blogTitle">Blog Title</label>
+
+                <input
+                    type="text"
+                    id="blogTitle"
+                    placeholder="Enter blog title"
+                    maxlength="120"
+                    required
+                >
+
+                <label for="blogAuthor">Author Name</label>
+
+                <input
+                    type="text"
+                    id="blogAuthor"
+                    placeholder="Enter author name"
+                    maxlength="60"
+                    required
+                >
+
+                <label for="blogCategory">Category</label>
+
+                <select id="blogCategory">
+                    <option>Technology</option>
+                    <option>Education</option>
+                    <option>Travel</option>
+                    <option>Food</option>
+                    <option>Lifestyle</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="blogImage">Image URL (Optional)</label>
+
+                <input
+                    type="url"
+                    id="blogImage"
+                    placeholder="https://example.com/image.jpg"
+                >
+
+                <label for="blogContent">Blog Content</label>
+
+                <textarea
+                    id="blogContent"
+                    placeholder="Write your blog here..."
+                    required
+                ></textarea>
+
+                <div class="form-buttons">
+
+                    <button type="button" id="saveDraftBtn">
+                        Save Draft
+                    </button>
+
+                    <button type="submit" id="publishBtn">
+                        Publish Post
+                    </button>
+
+                    <button type="button" id="cancelBtn">
+                        Cancel
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- FULL BLOG VIEW -->
+
+    <section id="viewSection" class="hidden">
+
+        <button id="backBtn">← Back to Posts</button>
+
+        <article class="full-blog">
+
+            <h1 id="viewTitle"></h1>
+
+            <p id="viewInfo"></p>
+
+            <img id="viewImage" class="hidden" alt="Blog image">
+
+            <p id="viewContent"></p>
+
+        </article>
+
+    </section>
+
+    <footer>
+        <p>© Blogify | Blogging Platform Project</p>
+    </footer>
+
+    <script src="blog.js"></script>
+</body>
+</html>

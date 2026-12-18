@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MoneyTrack - Expense Tracker</title>
+
+    <link rel="stylesheet" href="expense.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+        <h1>💰 MoneyTrack</h1>
+        <p>Personal Expense Tracker</p>
+    </header>
+
+    <main>
+
+        <!-- DASHBOARD -->
+
+        <section class="dashboard">
+
+            <div class="card balance">
+                <h3>Total Balance</h3>
+                <h1 id="balance">₹0.00</h1>
+            </div>
+
+            <div class="card income">
+                <h3>Total Income</h3>
+                <h1 id="totalIncome">₹0.00</h1>
+            </div>
+
+            <div class="card expense">
+                <h3>Total Expenses</h3>
+                <h1 id="totalExpense">₹0.00</h1>
+            </div>
+
+        </section>
+
+        <!-- ADD TRANSACTION -->
+
+        <section class="form-section">
+
+            <h2>➕ Add Transaction</h2>
+
+            <form id="transactionForm">
+
+                <div class="form-group">
+
+                    <label for="title">Transaction Title</label>
+
+                    <input
+                        type="text"
+                        id="title"
+                        placeholder="e.g. Salary, Shopping"
+                        maxlength="80"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="amount">Amount (₹)</label>
+
+                    <input
+                        type="number"
+                        id="amount"
+                        placeholder="Enter amount"
+                        min="0.01"
+                        max="100000000"
+                        step="0.01"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="type">Transaction Type</label>
+
+                    <select id="type">
+                        <option value="income">Income</option>
+                        <option value="expense">Expense</option>
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="category">Category</label>
+
+                    <select id="category" required></select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="date">Date</label>
+
+                    <input type="date" id="date" required>
+
+                </div>
+
+                <button type="submit" id="addBtn">
+                    Add Transaction
+                </button>
+
+            </form>
+
+            <p id="message" role="status"></p>
+
+        </section>
+
+        <!-- CHARTS -->
+
+        <section class="charts">
+
+            <div class="chart-card">
+
+                <h2>📊 Expense Categories</h2>
+
+                <div id="pieChart" class="pie-chart"></div>
+
+                <div id="chartLegend"></div>
+
+            </div>
+
+            <div class="chart-card">
+
+                <h2>📈 Monthly Overview</h2>
+
+                <div class="bar-chart">
+
+                    <div class="bar-group">
+                        <div id="incomeBar" class="bar income-bar"></div>
+                        <p>Income</p>
+                        <strong id="incomeBarValue">₹0</strong>
+                    </div>
+
+                    <div class="bar-group">
+                        <div id="expenseBar" class="bar expense-bar"></div>
+                        <p>Expenses</p>
+                        <strong id="expenseBarValue">₹0</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TRANSACTION HISTORY -->
+
+        <section class="history">
+
+            <div class="history-header">
+
+                <h2>📋 Transaction History</h2>
+
+                <select id="filter">
+                    <option value="all">All Transactions</option>
+                    <option value="income">Income Only</option>
+                    <option value="expense">Expenses Only</option>
+                </select>
+
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Category</th>
+                            <th>Type</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="transactionList"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© MoneyTrack | Expense Tracker Project</p>
+    </footer>
+
+    <script src="expense.js"></script>
+
+</body>
+</html>

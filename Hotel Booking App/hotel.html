@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StayEase - Hotel Booking</title>
+
+    <link rel="stylesheet" href="hotel.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <h1>🏨 StayEase</h1>
+
+        <nav>
+            <button id="homeBtn">Home</button>
+            <button id="hotelsBtn">Hotels</button>
+            <button id="bookingsBtn">My Bookings</button>
+        </nav>
+
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="homeSection">
+
+        <h1>Find Your Perfect Stay 🏖️</h1>
+
+        <p>Discover beautiful hotels at great prices.</p>
+
+        <button id="exploreBtn">Explore Hotels</button>
+
+    </section>
+
+    <!-- SEARCH HOTELS -->
+
+    <section class="hotel-section" id="hotelSection">
+
+        <h2>Explore Hotels</h2>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search hotel or city..."
+            >
+
+            <select id="cityFilter">
+                <option value="">All Cities</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Pune">Pune</option>
+                <option value="Goa">Goa</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Bangalore">Bangalore</option>
+            </select>
+
+            <select id="priceFilter">
+                <option value="">All Prices</option>
+                <option value="2000">Under ₹2,000</option>
+                <option value="4000">Under ₹4,000</option>
+                <option value="6000">Under ₹6,000</option>
+            </select>
+
+            <select id="ratingFilter">
+                <option value="">All Ratings</option>
+                <option value="4">4+ Stars</option>
+                <option value="4.5">4.5+ Stars</option>
+            </select>
+
+            <button id="resetBtn">Reset</button>
+
+        </div>
+
+        <p id="resultCount"></p>
+
+        <div id="hotelContainer" class="hotel-container"></div>
+
+    </section>
+
+    <!-- HOTEL DETAILS -->
+
+    <section id="detailsSection" class="hidden">
+
+        <button id="backBtn" class="back-btn">
+            ← Back to Hotels
+        </button>
+
+        <div class="details-card">
+
+            <div id="detailBanner" class="detail-banner"></div>
+
+            <h1 id="hotelName"></h1>
+
+            <p id="hotelCity"></p>
+
+            <p id="hotelRating"></p>
+
+            <h3>About This Hotel</h3>
+
+            <p id="hotelDescription"></p>
+
+            <h3>Amenities</h3>
+
+            <p id="hotelAmenities"></p>
+
+            <h2 id="hotelPrice"></h2>
+
+            <button id="bookNowBtn">Book Now</button>
+
+        </div>
+
+    </section>
+
+    <!-- BOOKING FORM -->
+
+    <section id="bookingSection" class="hidden">
+
+        <div class="booking-form">
+
+            <h2>Complete Your Booking</h2>
+
+            <p id="selectedHotel"></p>
+
+            <form id="bookingForm">
+
+                <label for="guestName">Full Name</label>
+
+                <input
+                    type="text"
+                    id="guestName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="guestEmail">Email Address</label>
+
+                <input
+                    type="email"
+                    id="guestEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="guestPhone">Phone Number</label>
+
+                <input
+                    type="tel"
+                    id="guestPhone"
+                    placeholder="Enter 10-digit phone number"
+                    pattern="[0-9]{10}"
+                    required
+                >
+
+                <label for="checkIn">Check-in Date</label>
+
+                <input type="date" id="checkIn" required>
+
+                <label for="checkOut">Check-out Date</label>
+
+                <input type="date" id="checkOut" required>
+
+                <label for="guests">Number of Guests</label>
+
+                <select id="guests">
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                </select>
+
+                <div class="price-summary">
+
+                    <h3>Booking Summary</h3>
+
+                    <p id="nightCount">Nights: 0</p>
+
+                    <h2 id="totalPrice">Total: ₹0</h2>
+
+                </div>
+
+                <p id="formMessage" role="status"></p>
+
+                <button type="submit">
+                    Confirm Booking
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- MY BOOKINGS -->
+
+    <section id="myBookingsSection" class="hidden">
+
+        <h1>📋 My Bookings</h1>
+
+        <div id="bookingsContainer"></div>
+
+    </section>
+
+    <!-- BOOKING SUCCESS -->
+
+    <section id="successSection" class="hidden">
+
+        <div class="success-card">
+
+            <h1>✅ Booking Confirmed!</h1>
+
+            <p>Your demonstration hotel booking has been saved.</p>
+
+            <button id="viewBookingsBtn">
+                View My Bookings
+            </button>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© StayEase | Hotel Booking Project</p>
+    </footer>
+
+    <script src="hotel.js"></script>
+
+</body>
+</html>
